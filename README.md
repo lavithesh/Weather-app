@@ -33,4 +33,4 @@ A simple weather forecasting application that provides a 6-day weather forecast 
 4. Open your browser and navigate to `http://localhost:3000`.
 
 ## Live Demo
-You can view the live application at [Weather App](https://guruprasad619.github.io/Weather-app/).
+You can view the live application at [Weather App](https://weather-app-lfei.vercel.app/).
